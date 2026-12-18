@@ -42,3 +42,11 @@ A partir de los **32 partidos regulares por equipo** de la Tabla Anual de la Lig
 ```bash
 pip install numpy matplotlib
 python analisis_poisson.py
+
+
+## Fuentes
+
+- **Tabla Anual Liga Profesional 2026 (32 PJ, GF y GC):** [Canchallena (La Nación)](https://canchallena.lanacion.com.ar/futbol/tabla-anual/) · [Clarín Deportes](https://www.clarin.com/deportes/tablas-torneo-clausura-2026-lucha-anual-rojo-vivo-river-cayo-barracas-dio-paso_0_QyI0P7L7nD.html)
+- **Comparativa estadística de campeones (20 PJ incl. playoffs):** [365Scores](https://www.365scores.com/es/news/river-belgrano-comparacion-campeones/)
+- **Contexto del partido (descanso 7 vs. 29 días, sede y cruces 2026):** [La Nación](https://www.lanacion.com.ar/deportes/futbol/river-vs-belgrano-cuando-es-el-partido-del-trofeo-de-campeones-2026-nid18122026/) · [TyC Sports](https://www.tycsports.com/liga-profesional-de-futbol/trofeo-de-campeones-2026-cuando-se-juega-fecha-y-sede-id774653.html)
+- **Resumen general del torneo:** [El Gráfico — Los 50 datos del Clausura 2026](https://www.elgrafico.com.ar/articulo/primera-division/104501/los-50-datos-que-dejo-el-clausura-2026-de-la-estrella-38-de-river-a-los-numeros-definitivos-del-anio)
